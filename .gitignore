@@ -33,3 +33,4 @@ relativity/latex/*
 
 # Videos: only the code goes to GitHub, not the rendered files
 videos/*.mp4
+__pycache__/
