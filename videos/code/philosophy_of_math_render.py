@@ -1,6 +1,7 @@
 # The Philosophization of Mathematics: about 22 s, 1920x1080, English text.
 # Usage: python philosophy_of_math_render.py out.mp4  |  python philosophy_of_math_render.py still 1.5 6 11 15 19 21.5
 # Needs numpy, scipy, Pillow and ffmpeg (no OpenCV).
+# This makes the silent video; philosophy_of_math_audio.py then adds the narration and music.
 import sys, subprocess
 import numpy as np
 from multiprocessing import Pool
