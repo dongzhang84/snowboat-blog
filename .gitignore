@@ -30,3 +30,6 @@ latex_jacob/
 relativity/latex/*
 !relativity/latex/main.pdf
 !relativity/latex/rediscovering-relativity-is-not-a-single-task.pdf
+
+# Videos: only the code goes to GitHub, not the rendered files
+videos/*.mp4
