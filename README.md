@@ -110,7 +110,7 @@ Deep-analysis articles in Chinese by [@snowboat84](https://x.com/snowboat84), co
     </tr>
     <tr>
       <td>100</td>
-      <td><a href="机器学习和新物理学：Physics of AI.md">机器学习和新物理学：Physics of AI</a></td>
+      <td><a href="archive/机器学习和新物理学：Physics of AI.md">机器学习和新物理学：Physics of AI</a></td>
       <td><a href="https://x.com/snowboat84/status/2090225823366431121">link</a></td>
       <td><a href="https://zhuanlan.zhihu.com/p/2073068990629409766">link</a></td>
     </tr>
@@ -236,13 +236,13 @@ Deep-analysis articles in Chinese by [@snowboat84](https://x.com/snowboat84), co
     </tr>
     <tr>
       <td>98</td>
-      <td><a href="AI Agent 时代的审查瓶颈：生产端爆炸，审查端原地不动.md">AI Agent 时代的审查瓶颈：生产端爆炸，审查端原地不动</a></td>
+      <td><a href="archive/AI Agent 时代的审查瓶颈：生产端爆炸，审查端原地不动.md">AI Agent 时代的审查瓶颈：生产端爆炸，审查端原地不动</a></td>
       <td><a href="https://x.com/snowboat84/status/2089506310685589606">link</a></td>
       <td><a href="https://zhuanlan.zhihu.com/p/2072927054794957746">link</a></td>
     </tr>
     <tr>
       <td>99</td>
-      <td><a href="AI Agent的物理裁判层.md">AI Agent 的物理裁判层</a></td>
+      <td><a href="archive/AI Agent的物理裁判层.md">AI Agent 的物理裁判层</a></td>
       <td><a href="https://x.com/snowboat84/status/2089889475845627926">link</a></td>
       <td><a href="https://zhuanlan.zhihu.com/p/2073308700148868253">link</a></td>
     </tr>
@@ -652,14 +652,14 @@ Deep-analysis articles in Chinese by [@snowboat84](https://x.com/snowboat84), co
 
 | # | Date | Article | X Post | X Views | 知乎 |
 |---|------|---------|--------|---------|------|
-| 100 | 8/19 | [机器学习和新物理学：Physics of AI](机器学习和新物理学：Physics%20of%20AI.md) | [link](https://x.com/snowboat84/status/2090225823366431121) | — | [link](https://zhuanlan.zhihu.com/p/2073068990629409766) |
-| 99 | 8/18 | [AI Agent 的物理裁判层](AI%20Agent的物理裁判层.md) | [link](https://x.com/snowboat84/status/2089889475845627926) | — | [link](https://zhuanlan.zhihu.com/p/2073308700148868253) |
-| 98 | 8/17 | [AI Agent 时代的审查瓶颈：生产端爆炸，审查端原地不动](AI%20Agent%20时代的审查瓶颈：生产端爆炸，审查端原地不动.md) | [link](https://x.com/snowboat84/status/2089506310685589606) | — | [link](https://zhuanlan.zhihu.com/p/2072927054794957746) |
-| 97 | 8/14 | [Physics for AI 总纲领：一张机器学习开放问题映射表](Physics%20for%20AI%20总纲领：一张机器学习开放问题映射表.md) | [link](https://x.com/snowboat84/status/2088415601635303536) | 14k | [link](https://zhuanlan.zhihu.com/p/2071793238617466286) |
-| 96 | 8/13 | [机器学习的开放问题总论](机器学习的开放问题总论.md) | [link](https://x.com/snowboat84/status/2088052989735080208) | 17k | [link](https://zhuanlan.zhihu.com/p/2070118344880034542) |
-| 95 | 8/12 | [机器学习的方法论总论](机器学习的方法论总论.md) | [link](https://x.com/snowboat84/status/2087691801297838417) | 21k | [link](https://zhuanlan.zhihu.com/p/2070023922616218684) |
-| 94 | 8/11 | [量子力学研究史（下）：多体、涌现与量子信息](量子力学研究史（下）：多体、涌现与量子信息.md) | [link](https://x.com/snowboat84/status/2087341491899494624) | 26k | [link](https://zhuanlan.zhihu.com/p/2069939340365526519) |
-| 93 | 8/10 | [AI Agent 七十年演化史](AI%20Agent%20七十年演化史.md) | [link](https://x.com/snowboat84/status/2086970112129851667) | 22k | [link](https://zhuanlan.zhihu.com/p/2070068609993412810) |
+| 100 | 8/19 | [机器学习和新物理学：Physics of AI](archive/机器学习和新物理学：Physics%20of%20AI.md) | [link](https://x.com/snowboat84/status/2090225823366431121) | — | [link](https://zhuanlan.zhihu.com/p/2073068990629409766) |
+| 99 | 8/18 | [AI Agent 的物理裁判层](archive/AI%20Agent的物理裁判层.md) | [link](https://x.com/snowboat84/status/2089889475845627926) | — | [link](https://zhuanlan.zhihu.com/p/2073308700148868253) |
+| 98 | 8/17 | [AI Agent 时代的审查瓶颈：生产端爆炸，审查端原地不动](archive/AI%20Agent%20时代的审查瓶颈：生产端爆炸，审查端原地不动.md) | [link](https://x.com/snowboat84/status/2089506310685589606) | — | [link](https://zhuanlan.zhihu.com/p/2072927054794957746) |
+| 97 | 8/14 | [Physics for AI 总纲领：一张机器学习开放问题映射表](archive/Physics%20for%20AI%20总纲领：一张机器学习开放问题映射表.md) | [link](https://x.com/snowboat84/status/2088415601635303536) | 14k | [link](https://zhuanlan.zhihu.com/p/2071793238617466286) |
+| 96 | 8/13 | [机器学习的开放问题总论](archive/机器学习的开放问题总论.md) | [link](https://x.com/snowboat84/status/2088052989735080208) | 17k | [link](https://zhuanlan.zhihu.com/p/2070118344880034542) |
+| 95 | 8/12 | [机器学习的方法论总论](archive/机器学习的方法论总论.md) | [link](https://x.com/snowboat84/status/2087691801297838417) | 21k | [link](https://zhuanlan.zhihu.com/p/2070023922616218684) |
+| 94 | 8/11 | [量子力学研究史（下）：多体、涌现与量子信息](archive/量子力学研究史（下）：多体、涌现与量子信息.md) | [link](https://x.com/snowboat84/status/2087341491899494624) | 26k | [link](https://zhuanlan.zhihu.com/p/2069939340365526519) |
+| 93 | 8/10 | [AI Agent 七十年演化史](archive/AI%20Agent%20七十年演化史.md) | [link](https://x.com/snowboat84/status/2086970112129851667) | 22k | [link](https://zhuanlan.zhihu.com/p/2070068609993412810) |
 | 92 | 8/7 | [AI for Physics 全景图（长篇科普）](archive/AI%20for%20Physics%20全景图.md) | [link](https://x.com/snowboat84/status/2085946919277461512) | 45k | [link](https://zhuanlan.zhihu.com/p/2069400751865176218) |
 | 91 | 8/6 | [什么是 MoE 和 MMoE 模型？](archive/什么是%20MoE%20和%20MMoE%20模型？.md) | [link](https://x.com/snowboat84/status/2085586981459828939) | 12k | [link](https://zhuanlan.zhihu.com/p/2069029218298680373) |
 | 90 | 8/5 | [自动驾驶的十年：那些空头支票是怎么开出来的](archive/自动驾驶的十年：那些空头支票是怎么开出来的.md) | [link](https://x.com/snowboat84/status/2085206937462002072) | 10k | [link](https://zhuanlan.zhihu.com/p/2068617164081344690) |
