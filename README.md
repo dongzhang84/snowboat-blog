@@ -2,7 +2,7 @@
 
 Deep-analysis articles in Chinese by [@snowboat84](https://x.com/snowboat84), covering AI & business, education, space exploration, physics & math, and more.
 
-## Topics
+## 百日百篇按 topics 分类
 
 <table>
   <thead>
