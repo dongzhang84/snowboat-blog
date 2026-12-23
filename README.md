@@ -4,11 +4,11 @@ Deep-analysis articles in Chinese by [@snowboat84](https://x.com/snowboat84), co
 
 ## 最新文章
 
-| 日期 | 文章 | X | 知乎 |
-|------|------|---|------|
-| 2026/12/22 | [现代数学地图：阅读计划](现代数学地图-阅读计划.md) | — | — |
-| 2026/12/14 | [AI时代的新数学之路](AI时代的新数学之路.md) | — | — |
-| 2026/8/19 | [机器学习和新物理学：Physics of AI](archive/机器学习和新物理学：Physics%20of%20AI.md) | [link](https://x.com/snowboat84/status/2090225823366431121) | [link](https://zhuanlan.zhihu.com/p/2073068990629409766) |
+| 日期 | 文章 |
+|------|------|
+| 2026/12/22 | [现代数学地图：阅读计划](现代数学地图-阅读计划.md) |
+| 2026/12/14 | [AI时代的新数学之路](AI时代的新数学之路.md) |
+| 2026/8/19 | [机器学习和新物理学：Physics of AI](archive/机器学习和新物理学：Physics%20of%20AI.md) |
 
 ## 百日百篇按 topics 分类
 
