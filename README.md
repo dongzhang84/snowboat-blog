@@ -760,6 +760,21 @@ Deep-analysis articles in Chinese by [@snowboat84](https://x.com/snowboat84), co
 | 2 | 4/7 | [2026 企业尸检报告：不用AI，你的公司能活过今年吗？](archive/2026%20企业尸检报告：不用AI，你的公司能活过今年吗？.md) | [link](https://x.com/snowboat84/status/2041672997959057517) | 200+ | — |
 | 1 | 4/5 | 兄弟们，我创业失败了，人生完整了 | [link](https://x.com/snowboat84/status/2040948420391940272) | 5.6k | — |
 
+## 未发表的文章
+
+| # | 写作日期 | 文章 |
+|---|----------|------|
+| 10 | 2026/5/15 | [AI 打进美国医疗生态的策略](AI%20打进美国医疗生态的策略.md) |
+| 9 | 2026/5/5 | [AI时代的三种人：为什么普通人该停止做产品](AI时代的三种人：为什么普通人该停止做产品.md) |
+| 8 | 2026/5/5 | [AI时代的三种人](AI时代的三种人.md) |
+| 7 | 2026/5/1 | [AGI 来了之后,我们该怎么布局?](AGI%20来了之后,我们该怎么布局%3F.md) |
+| 6 | 2026/4/29 | [AI 时代的创业方法论 v0:写给没有背景的普通人](AI%20时代的创业方法论.md) |
+| 5 | 2026/4/27 | [AI 提效是什么？一场存量焦虑里的"新大陆"游戏](AI%20提效是什么？一场存量焦虑里的%22新大陆%22游戏.md) |
+| 4 | 2026/4/24 | [AI 时代的个人英雄主义：你一个人可以做什么？](AI%20时代的个人英雄主义：你一个人可以做什么？.md) |
+| 3 | 2026/4/21 | [Transformer 之后,所有大模型其实都活在同一个笼子里](Transformer%20之后,所有大模型其实都活在同一个笼子里.md) |
+| 2 | 2026/4/21 | [Transformer 不是发明出来的，是被逼出来的：一部让机器理解语言的失败史](Transformer%20不是发明出来的，是被逼出来的：一部让机器理解语言的失败史.md) |
+| 1 | 2026/4/17 | [SpaceX 立志传（最终章）：星舰，星辰大海和IPO](SpaceX%20立志传（最终章）：星舰，星辰大海和IPO.md) |
+
 ## Writing Workflow
 
 Articles are drafted as rough notes, then expanded into structured pieces using the `/write-article` Claude Code skill from [vibe-writing-skills](https://github.com/dongzhang84/vibe-writing-skills) (my open-source writing skill repo). Each article includes:
