@@ -21,7 +21,11 @@ Deep-analysis articles in Chinese by [@snowboat84](https://x.com/snowboat84), co
 | 2026/12/14 | [AI时代的新数学之路](AI时代的新数学之路.md) |
 | 2026/8/19 | [机器学习和新物理学：Physics of AI](archive/机器学习和新物理学：Physics%20of%20AI.md) |
 
+[↑ 返回顶部](#snowboat-blog)
+
 ## 百日百篇按 topics 分类
+
+[↑ 返回顶部](#snowboat-blog)
 
 <table>
   <thead>
@@ -667,7 +671,11 @@ Deep-analysis articles in Chinese by [@snowboat84](https://x.com/snowboat84), co
   </tbody>
 </table>
 
+[↑ 返回顶部](#snowboat-blog)
+
 ## 2026 年百日百篇系列
+
+[↑ 返回顶部](#snowboat-blog)
 
 | # | Date | Article | X Post | X Views | 知乎 |
 |---|------|---------|--------|---------|------|
@@ -779,6 +787,8 @@ Deep-analysis articles in Chinese by [@snowboat84](https://x.com/snowboat84), co
 | 2 | 4/7 | [2026 企业尸检报告：不用AI，你的公司能活过今年吗？](archive/2026%20企业尸检报告：不用AI，你的公司能活过今年吗？.md) | [link](https://x.com/snowboat84/status/2041672997959057517) | 200+ | — |
 | 1 | 4/5 | 兄弟们，我创业失败了，人生完整了 | [link](https://x.com/snowboat84/status/2040948420391940272) | 5.6k | — |
 
+[↑ 返回顶部](#snowboat-blog)
+
 ## 未发表的文章
 
 | # | 写作日期 | 文章 |
@@ -796,6 +806,8 @@ Deep-analysis articles in Chinese by [@snowboat84](https://x.com/snowboat84), co
 | 2 | 2026/4/21 | [Transformer 不是发明出来的，是被逼出来的：一部让机器理解语言的失败史](archive/Transformer%20不是发明出来的，是被逼出来的：一部让机器理解语言的失败史.md) |
 | 1 | 2026/4/17 | [SpaceX 立志传（最终章）：星舰，星辰大海和IPO](archive/SpaceX%20立志传（最终章）：星舰，星辰大海和IPO.md) |
 
+[↑ 返回顶部](#snowboat-blog)
+
 ## Writing Workflow
 
 Articles are drafted as rough notes, then expanded into structured pieces using the `/write-article` Claude Code skill from [vibe-writing-skills](https://github.com/dongzhang84/vibe-writing-skills) (my open-source writing skill repo). Each article includes:
@@ -803,6 +815,8 @@ Articles are drafted as rough notes, then expanded into structured pieces using 
 - Fact-checked data via web search
 - References with source links
 - Original draft appended as an appendix
+
+[↑ 返回顶部](#snowboat-blog)
 
 ## Cover Images
 
@@ -818,6 +832,8 @@ Articles are drafted as rough notes, then expanded into structured pieces using 
 
 Claude 会从上下文推 slug，不用你打。底层是 `python3 scripts/cover.py <slug> "第一行" "第二行"`，要换配色 / 尺寸直接改 `scripts/cover.py` 顶部常量。
 
+[↑ 返回顶部](#snowboat-blog)
+
 ## Reading List
 
 A curated reading list ([reading-list.md](reading-list.md)) on AI & business transformation, organized in four stages:
@@ -827,6 +843,8 @@ A curated reading list ([reading-list.md](reading-list.md)) on AI & business tra
 3. **Acquisition & Growth**: rebuilding the customer engine
 4. **Data Sources**: McKinsey, a16z, CB Insights, BLS, and more
 
+[↑ 返回顶部](#snowboat-blog)
+
 ## Status
 
 Work in progress.
@@ -834,3 +852,5 @@ Work in progress.
 ---
 
 <sub>Personal study notes are kept in a separate repo: [dongzhang84/study_notes](https://github.com/dongzhang84/study_notes)</sub>
+
+[↑ 返回顶部](#snowboat-blog)
