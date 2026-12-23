@@ -764,7 +764,8 @@ Deep-analysis articles in Chinese by [@snowboat84](https://x.com/snowboat84), co
 
 | # | 写作日期 | 文章 |
 |---|----------|------|
-| 11 | 2026/8/16 | [AI Agent 时代的审查瓶颈-事实核查](archive/AI%20Agent%20时代的审查瓶颈-事实核查.md) |
+| 12 | 2026/8/16 | [AI Agent 时代的审查瓶颈-事实核查](archive/AI%20Agent%20时代的审查瓶颈-事实核查.md) |
+| 11 | 2026/6/1 | [美国AI垂直领域早期创业公司详细分析](archive/美国AI垂直领域早期创业公司详细分析.md) |
 | 10 | 2026/5/15 | [AI 打进美国医疗生态的策略](archive/AI%20打进美国医疗生态的策略.md) |
 | 9 | 2026/5/5 | [AI时代的三种人：为什么普通人该停止做产品](archive/AI时代的三种人：为什么普通人该停止做产品.md) |
 | 8 | 2026/5/5 | [AI时代的三种人](archive/AI时代的三种人.md) |
