@@ -10,8 +10,6 @@ Deep-analysis articles in Chinese by [@snowboat84](https://x.com/snowboat84), co
 - [未发表的文章](#未发表的文章)
 - [Writing Workflow](#writing-workflow)
 - [Cover Images](#cover-images)
-- [Reading List](#reading-list)
-- [Status](#status)
 
 ## 最新文章
 
@@ -817,19 +815,6 @@ Articles are drafted as rough notes, then expanded into structured pieces using 
 > **Claude**：跑 `python3 scripts/cover.py three-claude-skills "每个人都应该使用的" "三个最有用的 Claude Skill"`，产出 `cover-image/three-claude-skills/cover.png`。
 
 Claude 会从上下文推 slug，不用你打。底层是 `python3 scripts/cover.py <slug> "第一行" "第二行"`，要换配色 / 尺寸直接改 `scripts/cover.py` 顶部常量。
-
-## Reading List
-
-A curated reading list ([reading-list.md](reading-list.md)) on AI & business transformation, organized in four stages:
-
-1. **Death Traps**: understanding why traditional businesses fail
-2. **AI-Native Architecture**: the new paradigm
-3. **Acquisition & Growth**: rebuilding the customer engine
-4. **Data Sources**: McKinsey, a16z, CB Insights, BLS, and more
-
-## Status
-
-Work in progress.
 
 ---
 
